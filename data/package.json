@@ -1,0 +1,15 @@
+{
+  "build": "v9kt-0ac013",
+  "stack": [
+    "rust",
+    "java",
+    "csharp",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 732
+}
